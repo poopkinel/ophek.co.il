@@ -10,18 +10,18 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&family=Heebo:wght@300;400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--sea:#0a2540;--sea2:#123456;--sky:#8fd3ff;--pink:#ff5c8a;--white:#fff;--paper:#f4f8fb;--ink:#0a2540;--mut:#4a6178;--line:#d6e2ec}
+:root{color-scheme:dark;--sea:#0a2540;--sea2:#123456;--sky:#8fd3ff;--pink:#ff5c8a;--white:#fff;--paper:#f4f8fb;--ink:#0a2540;--mut:#3d5670;--line:#d6e2ec}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
-body{margin:0;background:var(--sea);color:var(--white);font:16.5px/1.6 "Hanken Grotesk","Heebo",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--sea);color:var(--white);font:16.5px/1.6 "Hanken Grotesk","Heebo",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
 :root[lang=he] body{font-family:"Heebo","Hanken Grotesk",system-ui,sans-serif}
 :root:not([lang=he]) .he,:root[lang=he] .en{display:none}
-h1,h2,h3{margin:0;line-height:1.05;font-weight:600}
-p{margin:0}
+h1,h2,h3{margin:0;line-height:1.1;font-weight:600;letter-spacing:-.01em;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
 a{color:inherit}
 .wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font:inherit;font-weight:600;text-decoration:none;cursor:pointer;border:1.5px solid currentColor;background:none;color:inherit}
-.btn.solid{background:var(--pink);border-color:var(--pink);color:var(--sea)}
+.btn.solid{background:#ffa3bc;border-color:#ffa3bc;color:var(--sea)}
 :focus-visible{outline:3px solid var(--sky);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -54,13 +54,13 @@ a{color:inherit}
 <style>
 .hero{padding:clamp(40px,7vw,88px) 0 clamp(28px,4vw,48px)}
 .hero h1{font-size:clamp(44px,8vw,96px);font-weight:300;letter-spacing:-.01em}
-.lead{font-size:clamp(20px,2.4vw,27px);line-height:1.35;max-width:30ch;margin-top:22px;color:#e8f4fc}
-.sub{margin-top:16px;max-width:62ch;color:#a9c7dd}
+.lead{font-size:clamp(20px,2.4vw,27px);line-height:1.35;max-width:32ch;margin-top:24px;color:#e8f4fc;text-wrap:balance}
+.sub{margin-top:18px;max-width:62ch;color:#c9def0}
 .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
 .fig{margin:clamp(28px,4vw,48px) 0 0}
 .fig svg{display:block;width:100%;height:auto;min-height:180px;direction:ltr}
-.fig figcaption{margin-top:12px;color:#a9c7dd;font-size:15px;max-width:70ch}
-.fig small{display:block;color:#7f9fb8;font-size:13px;margin-top:4px}
+.fig figcaption{margin-top:14px;color:#c9def0;font-size:15px;max-width:70ch}
+.fig small{display:block;color:#b5cde0;font-size:13px;margin-top:6px}
 .arc{fill:none;stroke-linecap:round;stroke-dasharray:var(--l);stroke-dashoffset:var(--l);animation:draw 1.4s ease-out forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
 </style>
@@ -84,16 +84,16 @@ a{color:inherit}
 .band{padding:clamp(48px,7vw,96px) 0}
 .light{background:var(--paper);color:var(--ink)}
 .head h2{font-size:clamp(32px,4.5vw,52px)}
-.head p{margin-top:12px;color:var(--mut);max-width:60ch;font-size:18px}
-.prog{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(16px,4vw,56px);padding:clamp(28px,4vw,44px) 0;border-top:1px solid var(--line)}
-.prog:first-of-type{margin-top:36px}
+.head p{margin-top:14px;color:var(--mut);max-width:56ch;font-size:18px}
+.prog{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px clamp(24px,5vw,72px);padding-top:clamp(48px,6vw,80px)}
+.prog:first-of-type{padding-top:clamp(40px,5vw,56px)}
 .prog h3{font-size:clamp(24px,2.8vw,32px)}
-.prog .what{margin-top:12px;color:var(--mut);max-width:46ch}
+.prog .what{margin-top:14px;color:var(--mut);max-width:44ch}
 .prog .tag{display:inline-block;margin-bottom:12px;font-size:13px;font-weight:600;color:#b0234f}
-.list{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:10px 20px}
-.list li{padding-inline-start:18px;position:relative}
-.list li::before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--pink)}
-.minor{margin:22px 0 10px;font-weight:600;font-size:15px}
+.list{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px 32px;align-content:start}
+.list li{padding-inline-start:20px;position:relative;line-height:1.45}
+.list li::before{content:"";position:absolute;inset-inline-start:0;top:.55em;width:8px;height:8px;border-radius:50%;background:var(--pink)}
+.minor{margin:36px 0 14px;font-weight:600;font-size:15px}
 @media(max-width:760px){.prog{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band light" id="teach">
@@ -193,11 +193,11 @@ a{color:inherit}
 </section>
 
 <style>
-.skyband{background:var(--sky);color:var(--sea)}
+.skyband{background:#c4e7ff;color:var(--sea)}
 .skyband .head p{color:#1d4566}
-.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:clamp(20px,3vw,36px);margin-top:36px}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:clamp(36px,5vw,56px) clamp(32px,6vw,96px);margin-top:clamp(40px,5vw,56px)}
 .tool h3{font-size:22px;line-height:1.2}
-.tool p{margin-top:8px;color:#1d4566}
+.tool p{margin-top:10px;color:#1d4566;max-width:46ch}
 .tool a{display:inline-block;margin-top:10px;font-weight:600;overflow-wrap:anywhere}
 .tool .n{font-size:clamp(44px,5vw,64px);font-weight:300;line-height:1;display:block;margin-bottom:6px}
 </style>
@@ -232,10 +232,10 @@ a{color:inherit}
 
 <style>
 .tl{margin-top:36px;border-top:1px solid var(--line)}
-.row{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.row{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px;padding:20px 0;border-bottom:1px solid var(--line)}
 .row .y{color:#b0234f;font-weight:600;font-variant-numeric:tabular-nums}
 .row b{font-weight:600}
-.row p{color:var(--mut)}
+.row p{color:var(--mut);margin-top:4px}
 .row.hl{background:linear-gradient(90deg,rgba(255,92,138,.08),transparent)}
 :root[lang=he] .row.hl{background:linear-gradient(-90deg,rgba(255,92,138,.08),transparent)}
 @media(max-width:520px){.row{grid-template-columns:minmax(0,1fr);gap:2px}}
@@ -262,13 +262,13 @@ a{color:inherit}
 </section>
 
 <style>
-.contact h2{font-size:clamp(36px,6vw,72px);font-weight:300}
+.contact h2{font-size:clamp(36px,6vw,72px);font-weight:300;letter-spacing:-.02em}
 .contact .sub{margin-top:14px}
 .mail{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:30px}
 .mail a.addr{font-size:clamp(20px,3vw,30px);font-weight:600;color:var(--sky);text-decoration:none;overflow-wrap:anywhere;direction:ltr}
 .copy{min-height:40px;font-size:15px;padding:0 16px}
 .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
-.foot{margin-top:clamp(48px,7vw,88px);padding-top:20px;border-top:1px solid rgba(143,211,255,.2);color:#7f9fb8;font-size:14px}
+.foot{margin-top:clamp(48px,7vw,88px);padding-top:20px;border-top:1px solid rgba(143,211,255,.2);color:#b5cde0;font-size:14px}
 </style>
 <section class="band contact" id="contact">
 <div class="wrap">
