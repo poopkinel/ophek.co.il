@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ophek Ozelle</title>
+<meta name="claude:search" content="A bilingual English and Hebrew personal website for an AI course producer, lecturer and trainer. It lists what he teaches (Transformers, an AI course for developers, hands-on GenAI, business training and AI for diplomats), teaching tools he built, his earlier career as a software and Unity developer, and contact links. Deep navy hero with an attention-diagram illustration, also known as a portfolio, CV site or about-me page.">
+<meta name="description" content="Ophek Ozelle: AI course producer, lecturer and trainer in Tel Aviv.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&family=Heebo:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--sea:#0a2540;--sea2:#123456;--sky:#8fd3ff;--pink:#ff5c8a;--white:#fff;--paper:#f4f8fb;--ink:#0a2540;--mut:#4a6178;--line:#d6e2ec}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--sea);color:var(--white);font:16.5px/1.6 "Hanken Grotesk","Heebo",system-ui,sans-serif;overflow-x:clip}
+:root[lang=he] body{font-family:"Heebo","Hanken Grotesk",system-ui,sans-serif}
+:root:not([lang=he]) .he,:root[lang=he] .en{display:none}
+h1,h2,h3{margin:0;line-height:1.05;font-weight:600}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:999px;font:inherit;font-weight:600;text-decoration:none;cursor:pointer;border:1.5px solid currentColor;background:none;color:inherit}
+.btn.solid{background:var(--pink);border-color:var(--pink);color:var(--sea)}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:rgba(10,37,64,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(143,211,255,.15)}
+.top .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
+.brand{font-weight:700;text-decoration:none;margin-inline-end:auto;font-size:18px}
+.nav{display:flex;gap:18px;flex-wrap:wrap}
+.nav a{text-decoration:none;color:#cfe3f2;font-size:15px}
+.nav a:hover{color:var(--white)}
+.lang{min-height:40px;padding:0 14px;font-size:15px}
+@media(max-width:760px){.nav{display:none}}
+</style>
+<header class="top">
+<div class="wrap">
+<a class="brand" href="#top"><span class="en">Ophek Ozelle</span><span class="he">אופק עוז-אל</span></a>
+<nav class="nav" aria-label="Sections">
+<a href="#teach"><span class="en">What I teach</span><span class="he">מה אני מלמד</span></a>
+<a href="#built"><span class="en">Built for teaching</span><span class="he">כלים שבניתי</span></a>
+<a href="#before"><span class="en">Background</span><span class="he">רקע</span></a>
+<a href="#contact"><span class="en">Contact</span><span class="he">צור קשר</span></a>
+</nav>
+<button class="btn lang" id="lang" type="button"><span class="en" lang="he">עברית</span><span class="he" lang="en">English</span></button>
+</div>
+</header>
+
+<style>
+.hero{padding:clamp(40px,7vw,88px) 0 clamp(28px,4vw,48px)}
+.hero h1{font-size:clamp(44px,8vw,96px);font-weight:300;letter-spacing:-.01em}
+.lead{font-size:clamp(20px,2.4vw,27px);line-height:1.35;max-width:30ch;margin-top:22px;color:#e8f4fc}
+.sub{margin-top:16px;max-width:62ch;color:#a9c7dd}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.fig{margin:clamp(28px,4vw,48px) 0 0}
+.fig svg{display:block;width:100%;height:auto;min-height:180px;direction:ltr}
+.fig figcaption{margin-top:12px;color:#a9c7dd;font-size:15px;max-width:70ch}
+.fig small{display:block;color:#7f9fb8;font-size:13px;margin-top:4px}
+.arc{fill:none;stroke-linecap:round;stroke-dasharray:var(--l);stroke-dashoffset:var(--l);animation:draw 1.4s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+</style>
+<section class="hero" id="top">
+<div class="wrap">
+<h1><span class="en">Ophek Ozelle</span><span class="he">אופק עוז-אל</span></h1>
+<p class="lead"><span class="en">I teach students, developers, businesses and diplomats to understand AI and use it well.</span><span class="he">אני מלמד סטודנטים, מפתחים, עסקים ודיפלומטים להבין בינה מלאכותית ולהשתמש בה נכון.</span></p>
+<p class="sub"><span class="en">AI course producer, lecturer and trainer in Tel Aviv. Before that, ten years as a software and Unity developer.</span><span class="he">מפיק קורסים, מרצה ומדריך בינה מלאכותית בתל אביב. לפני כן, עשר שנים כמפתח תוכנה ומפתח Unity.</span></p>
+<div class="ctas">
+<a class="btn solid" href="#contact"><span class="en">Book a training</span><span class="he">לתיאום הדרכה</span></a>
+<a class="btn" href="#teach"><span class="en">What I teach</span><span class="he">מה אני מלמד</span></a>
+</div>
+<figure class="fig">
+<svg id="attn" role="img" aria-label="Attention diagram: from the word 'it', arcs to every other word in the sentence, the thickest to 'workshop'"></svg>
+<figcaption><span class="en">Attention, the idea behind Transformers: to read “it”, the model weighs every other word and leans mostly on “workshop”, not “webinar”.</span><span class="he">Attention, הרעיון שמאחורי Transformers: כדי להבין את “it”, המודל שוקל כל מילה אחרת ונשען בעיקר על “workshop”, ולא על “webinar”.</span><small><span class="en">Illustrative weights.</span><span class="he">משקלים להמחשה.</span></small></figcaption>
+</figure>
+</div>
+</section>
+
+<style>
+.band{padding:clamp(48px,7vw,96px) 0}
+.light{background:var(--paper);color:var(--ink)}
+.head h2{font-size:clamp(32px,4.5vw,52px)}
+.head p{margin-top:12px;color:var(--mut);max-width:60ch;font-size:18px}
+.prog{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(16px,4vw,56px);padding:clamp(28px,4vw,44px) 0;border-top:1px solid var(--line)}
+.prog:first-of-type{margin-top:36px}
+.prog h3{font-size:clamp(24px,2.8vw,32px)}
+.prog .what{margin-top:12px;color:var(--mut);max-width:46ch}
+.prog .tag{display:inline-block;margin-bottom:12px;font-size:13px;font-weight:600;color:#b0234f}
+.list{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:10px 20px}
+.list li{padding-inline-start:18px;position:relative}
+.list li::before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--pink)}
+.minor{margin:22px 0 10px;font-weight:600;font-size:15px}
+@media(max-width:760px){.prog{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band light" id="teach">
+<div class="wrap">
+<div class="head">
+<h2><span class="en">What I teach</span><span class="he">מה אני מלמד</span></h2>
+<p><span class="en">Five programs, from how models work inside to how an office uses them daily.</span><span class="he">חמש תוכניות: מאיך מודלים עובדים מבפנים ועד איך משרד משתמש בהם ביום-יום.</span></p>
+</div>
+
+<article class="prog">
+<div>
+<h3><span class="en">Transformers, explained clearly</span><span class="he">Transformers, בהסבר ברור</span></h3>
+<p class="what"><span class="en">How a language model is built, trained and run, from embeddings to attention, taught with animation and interactive simulations. Taught to students with no coding background.</span><span class="he">איך מודל שפה נבנה, מאומן ורץ, מ-embeddings ועד attention, בעזרת אנימציה וסימולציות אינטראקטיביות. הועבר לסטודנטים ללא רקע בתכנות.</span></p>
+</div>
+<ul class="list">
+<li><span class="en">Embeddings and positional encoding</span><span class="he">Embeddings וקידוד מיקום</span></li>
+<li><span class="en">Self-attention and multi-head attention</span><span class="he">Self-attention ו-multi-head attention</span></li>
+<li><span class="en">Encoders, decoders and masking</span><span class="he">Encoder, decoder ו-masking</span></li>
+<li><span class="en">Training versus inference</span><span class="he">אימון מול inference</span></li>
+</ul>
+</article>
+
+<article class="prog">
+<div>
+<h3><span class="en">AI course for software developers</span><span class="he">קורס AI למפתחי תוכנה</span></h3>
+<p class="what"><span class="en">A recorded course of hour-long lessons, made entirely with an AI lesson production pipeline and thoroughly audited by me.</span><span class="he">קורס מוקלט של שיעורים בני כשעה, שהופק כולו בפייפליין הפקת שיעורים מבוסס AI ונבדק על ידי לעומק.</span></p>
+</div>
+<ul class="list">
+<li>OpenCode</li>
+<li><span class="en">Prompt engineering for development</span><span class="he">הנדסת פרומפטים לפיתוח</span></li>
+<li><span class="en">Python with AI</span><span class="he">פייתון עם AI</span></li>
+<li><span class="en">JavaScript and TypeScript with AI</span><span class="he">JavaScript ו-TypeScript עם AI</span></li>
+<li><span class="en">Rapid prototyping with Bolt</span><span class="he">פרוטוטייפינג מהיר עם Bolt</span></li>
+<li><span class="en">Debugging, refactoring and code review</span><span class="he">דיבאגינג, ריפקטורינג וסקירת קוד</span></li>
+<li><span class="en">Security and responsible AI coding</span><span class="he">אבטחה וכתיבת קוד אחראית עם AI</span></li>
+<li><span class="en">Capstone: a full app built with AI</span><span class="he">פרויקט גמר: אפליקציה שלמה שנבנתה עם AI</span></li>
+</ul>
+</article>
+
+<article class="prog">
+<div>
+<h3><span class="en">Hands-on GenAI and LLMs</span><span class="he">GenAI ומודלי שפה, בידיים</span></h3>
+<p class="what"><span class="en">Practical sessions built around notebooks and real code.</span><span class="he">מפגשים מעשיים סביב מחברות וקוד אמיתי.</span></p>
+</div>
+<ul class="list">
+<li><span class="en">From classic NLP to Word2Vec and BERT</span><span class="he">מ-NLP קלאסי ל-Word2Vec ו-BERT</span></li>
+<li><span class="en">Attention and Transformers</span><span class="he">Attention ו-Transformers</span></li>
+<li><span class="en">Fine-tuning with PyTorch, including LoRA and PEFT</span><span class="he">Fine-tuning עם PyTorch, כולל LoRA ו-PEFT</span></li>
+<li><span class="en">RAG with LangChain, FAISS and Pinecone</span><span class="he">RAG עם LangChain, FAISS ו-Pinecone</span></li>
+<li><span class="en">Evaluating LLMs and RAG systems</span><span class="he">הערכת מודלי שפה ומערכות RAG</span></li>
+<li><span class="en">n8n automation and AI agents</span><span class="he">אוטומציה עם n8n וסוכני AI</span></li>
+<li><span class="en">Connecting apps to LLM APIs</span><span class="he">חיבור אפליקציות ל-API של מודלי שפה</span></li>
+</ul>
+</article>
+
+<article class="prog">
+<div>
+<p class="tag"><span class="en">Tel Aviv</span><span class="he">תל אביב</span></p>
+<h3><span class="en">AI training for businesses</span><span class="he">הדרכות AI לעסקים</span></h3>
+<p class="what"><span class="en">Workshops and one-on-one coaching built around the team’s real work.</span><span class="he">סדנאות וליווי אישי שנבנים סביב העבודה האמיתית של הצוות.</span></p>
+</div>
+<div>
+<p class="minor" style="margin-top:0"><span class="en">Examples from recent workshops</span><span class="he">דוגמאות מסדנאות אחרונות</span></p>
+<ul class="list">
+<li><span class="en">Clearing an email backlog and drafting replies</span><span class="he">טיפול בתיבת מייל עמוסה וניסוח תשובות</span></li>
+<li><span class="en">Turning meeting notes into an action list</span><span class="he">הפיכת סיכום פגישה לרשימת משימות</span></li>
+<li><span class="en">A monthly budget summary</span><span class="he">סיכום תקציב חודשי</span></li>
+<li><span class="en">Comparing supplier quotes</span><span class="he">השוואת הצעות מחיר של ספקים</span></li>
+<li><span class="en">A new-hire onboarding checklist</span><span class="he">צ׳קליסט קליטה לעובד חדש</span></li>
+<li><span class="en">A reusable AI workspace with standing instructions</span><span class="he">סביבת עבודה קבועה עם הנחיות קבועות ל-AI</span></li>
+<li><span class="en">Working with custom business web apps</span><span class="he">עבודה עם אפליקציות ווב ייעודיות לעסק</span></li>
+</ul>
+<p class="minor"><span class="en">In one-on-one coaching</span><span class="he">בליווי אישי</span></p>
+<ul class="list">
+<li><span class="en">A mental model for breaking tasks into workflows that can be handed to AI</span><span class="he">מודל חשיבה לפירוק משימות לתהליכים שאפשר להעביר ל-AI</span></li>
+<li><span class="en">Moving desktop-only tasks to mobile, so the owner no longer has to rush to the office</span><span class="he">העברת משימות שדרשו מחשב משרדי לנייד, כך שבעל העסק כבר לא צריך להגיע למשרד בהתראה קצרה</span></li>
+</ul>
+</div>
+</article>
+
+<article class="prog">
+<div>
+<h3><span class="en">AI for diplomats</span><span class="he">AI לדיפלומטים</span></h3>
+<p class="what"><span class="en">Data safety and privacy, efficient office work, and using the latest features effectively.</span><span class="he">בטיחות מידע ופרטיות, עבודה משרדית יעילה ושימוש נכון בכלים החדשים ביותר.</span></p>
+</div>
+<ul class="list">
+<li><span class="en">Data safety and privacy</span><span class="he">בטיחות מידע ופרטיות</span></li>
+<li><span class="en">Efficient office work</span><span class="he">עבודה משרדית יעילה</span></li>
+<li><span class="en">Public speaking practice</span><span class="he">תרגול דיבור מול קהל</span></li>
+<li><span class="en">Robust analysis</span><span class="he">ניתוח יסודי ואמין</span></li>
+<li><span class="en">Source checking</span><span class="he">בדיקת מקורות</span></li>
+<li><span class="en">Automated briefs</span><span class="he">תדריכים אוטומטיים</span></li>
+<li><span class="en">Economic data from UN Comtrade and the WTO</span><span class="he">נתונים כלכליים מ-UN Comtrade ומה-WTO</span></li>
+</ul>
+</article>
+</div>
+</section>
+
+<style>
+.skyband{background:var(--sky);color:var(--sea)}
+.skyband .head p{color:#1d4566}
+.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:clamp(20px,3vw,36px);margin-top:36px}
+.tool h3{font-size:22px;line-height:1.2}
+.tool p{margin-top:8px;color:#1d4566}
+.tool a{display:inline-block;margin-top:10px;font-weight:600;overflow-wrap:anywhere}
+.tool .n{font-size:clamp(44px,5vw,64px);font-weight:300;line-height:1;display:block;margin-bottom:6px}
+</style>
+<section class="band skyband" id="built">
+<div class="wrap">
+<div class="head">
+<h2><span class="en">Built for teaching</span><span class="he">כלים שבניתי להוראה</span></h2>
+<p><span class="en">Tools I made so the ideas can be seen and tried, not just heard.</span><span class="he">כלים שבניתי כדי שאפשר יהיה לראות ולנסות את הרעיונות, ולא רק לשמוע עליהם.</span></p>
+</div>
+<div class="tools">
+<div class="tool">
+<span class="n">15</span>
+<h3><span class="en">Interactive GenAI simulations</span><span class="he">סימולציות GenAI אינטראקטיביות</span></h3>
+<p><span class="en">Hands-on demos for NLP, deep learning and large language models.</span><span class="he">הדגמות מעשיות ל-NLP, למידה עמוקה ומודלי שפה גדולים.</span></p>
+<a href="https://simulations.ophek.co.il/gen-ai-and-llms/">simulations.ophek.co.il</a>
+</div>
+<div class="tool">
+<h3><span class="en">Transformers teaching animation</span><span class="he">אנימציה ללימוד Transformers</span></h3>
+<p><span class="en">A long, step-by-step animation of how a Transformer is built, trained and run.</span><span class="he">אנימציה ארוכה, צעד אחר צעד, של איך Transformer נבנה, מאומן ורץ.</span></p>
+</div>
+<div class="tool">
+<h3><span class="en">AI lesson production pipeline</span><span class="he">פייפליין להפקת שיעורים עם AI</span></h3>
+<p><span class="en">Turns a lesson plan into a narrated, hour-long screen-capture lesson with an AI voice and a lip-synced avatar.</span><span class="he">הופך מערך שיעור לשיעור מוקלט של כשעה, עם קריינות AI ואווטאר מסונכרן.</span></p>
+</div>
+<div class="tool">
+<h3><span class="en">Lean proof game</span><span class="he">משחק הוכחות ב-Lean</span></h3>
+<p><span class="en">A tap-to-play game for learning to write proofs in Lean.</span><span class="he">משחק לנייד ללימוד כתיבת הוכחות ב-Lean.</span></p>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.tl{margin-top:36px;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.row .y{color:#b0234f;font-weight:600;font-variant-numeric:tabular-nums}
+.row b{font-weight:600}
+.row p{color:var(--mut)}
+.row.hl{background:linear-gradient(90deg,rgba(255,92,138,.08),transparent)}
+:root[lang=he] .row.hl{background:linear-gradient(-90deg,rgba(255,92,138,.08),transparent)}
+@media(max-width:520px){.row{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="band light" id="before">
+<div class="wrap">
+<div class="head">
+<h2><span class="en">Before AI</span><span class="he">לפני ה-AI</span></h2>
+<p><span class="en">Ten years building software, and teaching all along the way.</span><span class="he">עשר שנים של פיתוח תוכנה, והוראה לאורך כל הדרך.</span></p>
+</div>
+<div class="tl">
+<div class="row"><span class="y"><span class="en">Studies</span><span class="he">לימודים</span></span><div><b><span class="en">Lautman program, Tel Aviv University</span><span class="he">תוכנית לאוטמן, אוניברסיטת תל אביב</span></b></div></div>
+<div class="row"><span class="y"><span class="en">Service</span><span class="he">שירות</span></span><div><b><span class="en">Technological military instructor, IDF</span><span class="he">מדריך טכנולוגי, צה״ל</span></b><p><span class="en">Taught technological courses, and mentored top recruits in a high-intensity military program.</span><span class="he">העברתי קורסים טכנולוגיים וחנכתי מתגייסים מצטיינים בתוכנית צבאית אינטנסיבית.</span></p></div></div>
+<div class="row"><span class="y">2015–16</span><div><b><span class="en">Python developer, Magen 100 Cybersecurity</span><span class="he">מפתח פייתון, מגן 100 סייבר</span></b><p><span class="en">Data collection and parsing systems for network security.</span><span class="he">מערכות לאיסוף ופענוח נתונים לאבטחת רשתות.</span></p></div></div>
+<div class="row"><span class="y">2016–17</span><div><b><span class="en">Volunteer teacher, Techlift</span><span class="he">מורה מתנדב, Techlift</span></b><p><span class="en">Taught programming and problem-solving to teenagers from underprivileged backgrounds at a boarding school.</span><span class="he">לימדתי תכנות וחשיבה טכנולוגית בני נוער מרקע מוחלש בפנימייה.</span></p></div></div>
+<div class="row"><span class="y">2017–18</span><div><b><span class="en">Co-founder and CTO, blockchain education start-up</span><span class="he">שותף מייסד ו-CTO, סטארט-אפ לחינוך בלוקצ׳יין</span></b></div></div>
+<div class="row"><span class="y">2019</span><div><b><span class="en">Python teaching assistant, Shenkar College</span><span class="he">מתרגל פייתון, שנקר</span></b><p><span class="en">Taught beginner Python to a class of 20.</span><span class="he">לימדתי פייתון למתחילים בכיתה של 20 סטודנטים.</span></p></div></div>
+<div class="row"><span class="y"><span class="en">Teaching</span><span class="he">הוראה</span></span><div><b><span class="en">Lecturer, content writer and instructor, TAU Courses Center</span><span class="he">מרצה, כותב תוכן ומדריך, מרכז הקורסים של אוניברסיטת תל אביב</span></b><p><span class="en">Organized a hackathon for students with Tel Aviv University and non-profits.</span><span class="he">ארגנתי האקתון לסטודנטים בשיתוף האוניברסיטה ועמותות.</span></p></div></div>
+<div class="row"><span class="y">2021–22</span><div><b><span class="en">Unity developer, Plethora</span><span class="he">מפתח Unity, Plethora</span></b><p><span class="en">Educational WebGL games built on physics and chemistry.</span><span class="he">משחקי WebGL חינוכיים מבוססי פיזיקה וכימיה.</span></p></div></div>
+<div class="row"><span class="y">2022–24</span><div><b><span class="en">Unity developer and simulation engineer, Asgard Systems</span><span class="he">מפתח Unity ומהנדס סימולציות, Asgard Systems</span></b><p><span class="en">VR and AR simulations for medicine and tourism.</span><span class="he">סימולציות VR ו-AR לרפואה ולתיירות.</span></p></div></div>
+<div class="row hl"><span class="y">2024–26</span><div><b><span class="en">Unity game developer, Papaya Games</span><span class="he">מפתח משחקי Unity, Papaya Games</span></b><p><span class="en">Owned core features played daily by millions of users.</span><span class="he">הובלתי פיצ׳רים מרכזיים שמיליוני משתמשים שיחקו בהם מדי יום.</span></p></div></div>
+</div>
+</div>
+</section>
+
+<style>
+.contact h2{font-size:clamp(36px,6vw,72px);font-weight:300}
+.contact .sub{margin-top:14px}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:30px}
+.mail a.addr{font-size:clamp(20px,3vw,30px);font-weight:600;color:var(--sky);text-decoration:none;overflow-wrap:anywhere;direction:ltr}
+.copy{min-height:40px;font-size:15px;padding:0 16px}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.foot{margin-top:clamp(48px,7vw,88px);padding-top:20px;border-top:1px solid rgba(143,211,255,.2);color:#7f9fb8;font-size:14px}
+</style>
+<section class="band contact" id="contact">
+<div class="wrap">
+<h2><span class="en">Let’s talk</span><span class="he">בואו נדבר</span></h2>
+<p class="sub"><span class="en">Workshops, courses and lectures, for developer teams, businesses and the foreign service.</span><span class="he">סדנאות, קורסים והרצאות לצוותי פיתוח, לעסקים ולשירות החוץ.</span></p>
+<div class="mail">
+<a class="addr" href="mailto:Ophek.Ozelle@gmail.com">Ophek.Ozelle@gmail.com</a>
+<button class="btn copy" id="copy" type="button"><span class="en">Copy</span><span class="he">העתקה</span></button>
+</div>
+<div class="links">
+<a class="btn solid" href="https://www.linkedin.com/in/ophek-ozelle-3568ab149" target="_blank" rel="noopener">LinkedIn</a>
+</div>
+<p class="foot"><span class="en">© 2026 Ophek Ozelle · Tel Aviv</span><span class="he">© 2026 אופק עוז-אל · תל אביב</span></p>
+</div>
+</section>
+
+<script>
+{
+const root=document.documentElement;
+const setLang=l=>{root.lang=l;root.dir=l==='he'?'rtl':'ltr';try{localStorage.setItem('lang',l)}catch(e){}};
+let saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+setLang(saved||((navigator.language||'').startsWith('he')?'he':'en'));
+document.getElementById('lang').addEventListener('click',()=>setLang(root.lang==='he'?'en':'he'));
+
+const copyBtn=document.getElementById('copy');
+copyBtn.addEventListener('click',async()=>{
+  const span=copyBtn.querySelector(root.lang==='he'?'.he':'.en'),old=span.textContent;
+  try{await navigator.clipboard.writeText('Ophek.Ozelle@gmail.com');span.textContent=root.lang==='he'?'הועתק':'Copied'}
+  catch(e){span.textContent=root.lang==='he'?'לא הועתק':'Copy failed'}
+  setTimeout(()=>span.textContent=old,1800);
+});
+
+const svg=document.getElementById('attn'),NS='http://www.w3.org/2000/svg';
+const T=['The','workshop','beat','the','webinar','because','it','was','hands-on'];
+const W=[.03,.48,.05,.02,.2,.04,.08,.02,.08];
+const SRC=6,KEY=1,BASE=270,FS=34,GAP=26,PAD=8;
+const el=(n,a)=>{const e=document.createElementNS(NS,n);for(const k in a)e.setAttribute(k,a[k]);return e};
+const draw=()=>{
+  svg.textContent='';
+  const g=el('g',{});svg.appendChild(g);
+  const xs=[];let x=PAD;
+  for(let i=0;i<T.length;i++){
+    const t=el('text',{y:BASE,'font-size':FS,'font-family':'Hanken Grotesk, system-ui, sans-serif','font-weight':i===SRC?700:400,fill:i===SRC?'#ff5c8a':'#ffffff','text-anchor':'start'});
+    t.textContent=T[i];g.appendChild(t);
+    const w=t.getComputedTextLength()||T[i].length*FS*.55;
+    t.setAttribute('x',x);xs.push({c:x+w/2,w});x+=w+GAP;
+  }
+  const width=x-GAP+PAD,H=390;
+  svg.setAttribute('viewBox',`0 0 ${width} ${H}`);
+  const s=xs[SRC].c,top=BASE-FS-8;
+  for(let i=0;i<T.length;i++){
+    if(i===SRC)continue;
+    const c=xs[i].c,h=Math.min(Math.abs(c-s)*.42,(top-14)/2);
+    const p=el('path',{class:'arc',d:`M${s},${top} Q${(s+c)/2},${top-2*h} ${c},${top}`,stroke:i===KEY?'#ff5c8a':'#8fd3ff','stroke-width':(1.5+W[i]*20).toFixed(1),'stroke-opacity':i===KEY?1:(.3+W[i]*3).toFixed(2)});
+    svg.insertBefore(p,g);
+    const L=p.getTotalLength();p.style.setProperty('--l',L);p.style.animationDelay=(Math.abs(i-SRC)*.06)+'s';
+  }
+  for(let i=0;i<T.length;i++){
+    const bw=Math.max(18,xs[i].w*.6),bh=Math.max(3,W[i]*150);
+    svg.appendChild(el('rect',{x:xs[i].c-bw/2,y:BASE+22,width:bw,height:bh,rx:3,fill:i===KEY?'#ff5c8a':i===SRC?'#ffffff':'#8fd3ff','fill-opacity':i===KEY||i===SRC?1:.55}));
+  }
+};
+draw();
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(draw);
+}
+</script>
+</body>
+</html>
