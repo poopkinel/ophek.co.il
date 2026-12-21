@@ -275,7 +275,7 @@ a{color:inherit}
 <h2><span class="en">Let’s talk</span><span class="he">בואו נדבר</span></h2>
 <p class="sub"><span class="en">Workshops, courses and lectures, for developer teams, businesses and the foreign service.</span><span class="he">סדנאות, קורסים והרצאות לצוותי פיתוח, לעסקים ולשירות החוץ.</span></p>
 <div class="mail">
-<a class="addr" href="mailto:Ophek.Ozelle@gmail.com">Ophek.Ozelle@gmail.com</a>
+<a class="addr" href="mailto:hello@ophek.co.il">hello@ophek.co.il</a>
 <button class="btn copy" id="copy" type="button"><span class="en">Copy</span><span class="he">העתקה</span></button>
 </div>
 <div class="links">
@@ -296,7 +296,7 @@ document.getElementById('lang').addEventListener('click',()=>setLang(root.lang==
 const copyBtn=document.getElementById('copy');
 copyBtn.addEventListener('click',async()=>{
   const span=copyBtn.querySelector(root.lang==='he'?'.he':'.en'),old=span.textContent;
-  try{await navigator.clipboard.writeText('Ophek.Ozelle@gmail.com');span.textContent=root.lang==='he'?'הועתק':'Copied'}
+  try{await navigator.clipboard.writeText('hello@ophek.co.il');span.textContent=root.lang==='he'?'הועתק':'Copied'}
   catch(e){span.textContent=root.lang==='he'?'לא הועתק':'Copy failed'}
   setTimeout(()=>span.textContent=old,1800);
 });
