@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Unproven לבתי ספר</title>
+<meta name="description" content="משחק הרפתקאות תלת־ממדי שבו מתקדמים באמצעות הוכחות מתמטיות. פיילוט חינם לקבוצות של כיתות ז׳–ט׳.">
+<link rel="canonical" href="https://ophek.co.il/unproven/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:url" content="https://ophek.co.il/unproven/">
+<meta property="og:title" content="The Unproven לבתי ספר">
+<meta property="og:description" content="משחק הרפתקאות תלת־ממדי שבו מתקדמים באמצעות הוכחות מתמטיות. פיילוט חינם לקבוצות של כיתות ז׳–ט׳.">
+<meta property="og:image" content="https://ophek.co.il/unproven/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&family=Heebo:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Colours, type and buttons are the ones from ophek.co.il */
+:root{color-scheme:dark;--sea:#0a2540;--sky:#8fd3ff;--pink:#ff5c8a;--white:#fff;--paper:#e6edf2;--ink:#0a2540;--mut:#33495f;--line:#cad6e0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--sea);color:var(--white);font:16.5px/1.6 "Heebo","Hanken Grotesk",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+h1,h2,h3{margin:0;line-height:1.1;font-weight:600;letter-spacing:-.01em;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+.nb{white-space:nowrap}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;font:inherit;font-weight:600;text-decoration:none;cursor:pointer;border:1.5px solid currentColor;background:none;color:inherit}
+.btn.solid{background:#ffa3bc;border-color:#ffa3bc;color:var(--sea)}
+:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.top{position:sticky;top:0;z-index:5;background:rgba(10,37,64,.94);backdrop-filter:blur(8px);border-bottom:1px solid rgba(143,211,255,.15)}
+.top .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
+.brand{font-weight:700;text-decoration:none;margin-inline-end:auto;font-size:18px;padding-block:10px}
+.nav{display:flex;gap:18px}
+.nav a{white-space:nowrap;text-decoration:none;color:#cfe3f2;font-size:15px;padding-block:10px}
+.nav a:hover{color:var(--white)}
+
+/* The picture fills the left of the first screen and fades into the navy behind the text; on phones it sits on top */
+.hero{position:relative;overflow:hidden}
+.hero picture{position:absolute;inset-block:0;left:0;width:74%}
+.hero img{display:block;width:100%;height:100%;object-fit:cover;object-position:80% 40%}
+.hero picture::after{content:"";position:absolute;inset:0;background:linear-gradient(to right,transparent 40%,rgba(10,37,64,.72) 64%,var(--sea) 80%)}
+.hero .wrap{position:relative;display:flex;align-items:center;min-height:min(640px,82vh);padding-block:clamp(40px,6vw,72px)}
+.hero .text{width:43%}
+.hero h1{font:300 clamp(44px,6.4vw,84px)/1.05 "Hanken Grotesk","Heebo",sans-serif}
+.lead{font-size:clamp(21px,2.2vw,28px);line-height:1.35;max-width:28ch;margin-top:18px;color:#e8f4fc;text-wrap:balance}
+.sub{margin-top:18px;max-width:58ch;color:#c9def0}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+
+.try{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px clamp(32px,6vw,96px);align-items:center}
+.lands{display:block;max-width:1400px;margin:clamp(36px,5vw,64px) auto 0}
+.lands img{display:block;width:100%;height:auto}
+.task{margin:26px 0 0;font-size:clamp(18px,1.7vw,20px);line-height:1.6}
+.task dt{color:var(--sky);font-weight:600}
+.task dd{margin:2px 0 18px}
+.from{color:#b5cde0;font-size:15px}
+.ward{background:#123456;border:1px solid rgba(143,211,255,.25);border-radius:18px;padding:clamp(20px,2.6vw,32px)}
+.guard{display:flex;gap:6px}
+.guard i{flex:1;height:10px;border-radius:5px;background:var(--pink)}
+.guard i.off{background:rgba(143,211,255,.2)}
+.code{direction:ltr;text-align:left;font:17px/1.8 ui-monospace,Menlo,Consolas,"DejaVu Sans Mono",monospace;margin-top:20px;padding:16px 18px;border-radius:12px;background:var(--sea);color:#e8f4fc}
+.code div{white-space:nowrap}
+.code .goal{color:var(--sky);font-weight:600}
+.tiles{direction:ltr;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.tiles button{min-height:48px;border-radius:12px;border:1.5px solid rgba(143,211,255,.55);background:none;color:var(--white);font:600 16px/1 ui-monospace,Menlo,Consolas,"DejaVu Sans Mono",monospace;cursor:pointer}
+.tiles button:hover{background:rgba(143,211,255,.14)}
+.tiles button:disabled{opacity:.45;cursor:default;background:none}
+.say{margin-top:20px;min-height:3.2em;color:#e8f4fc}
+.say.bad{color:#ffc2d2}
+.again{min-height:44px;padding:0 18px;font-size:15px}
+
+.band{padding:clamp(44px,6vw,84px) 0}
+.band h2{font-size:clamp(32px,4.5vw,52px)}
+.skyband{background:#c4e7ff;color:var(--sea)}
+.pilot{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px clamp(24px,5vw,72px);align-items:start}
+.time bdi{white-space:nowrap}
+.time{font-size:clamp(56px,8vw,96px);font-weight:300;line-height:1;margin-top:22px}
+.time span{display:block;font-size:20px;font-weight:600;line-height:1.4;margin-top:6px}
+.offer p{font-size:clamp(18px,1.7vw,20px);line-height:1.55;max-width:52ch}
+.offer p+p{margin-top:16px}
+.offer .btn{margin-top:24px;background:var(--sea);border-color:var(--sea);color:var(--white)}
+
+.light{background:var(--paper);color:var(--ink)}
+.facts{margin:32px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px clamp(24px,4vw,56px)}
+.facts dt{font-weight:600;font-size:18px;line-height:1.35}
+.facts dd{margin:4px 0 0;color:var(--mut)}
+.me{padding-top:0}
+.tl{margin-top:28px;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:8em minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.row .y{color:#b0234f;font-weight:600}
+.row b{font-weight:600}
+.row p{color:var(--mut);margin-top:4px;max-width:70ch}
+
+.contact h2{font-size:clamp(36px,6vw,72px);font-weight:300}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;margin-top:26px}
+.mail .addr{font-size:clamp(20px,3vw,30px);font-weight:600;color:var(--sky);text-decoration:none;direction:ltr;padding-block:6px}
+.copy{min-height:44px;font-size:15px;padding:0 18px}
+.foot{margin-top:clamp(40px,6vw,72px);padding-top:20px;border-top:1px solid rgba(143,211,255,.2);color:#b5cde0;font-size:14px}
+.foot a{display:inline-block;padding-block:10px}
+@media(max-width:900px){.hero picture{position:relative;display:block;width:100%;height:min(74vw,46vh)}.hero picture::after{background:linear-gradient(to bottom,transparent 76%,var(--sea) 100%)}.hero img{object-position:50% 40%}.hero .wrap{min-height:0;padding-block:8px 44px}.hero .text{width:100%}.try,.pilot{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.nav{display:none}}
+@media(max-width:560px){.facts{grid-template-columns:minmax(0,1fr);gap:18px}.row{grid-template-columns:minmax(0,1fr);gap:2px}.ctas .btn{flex:1 1 auto}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="top">
+<div class="wrap">
+<a class="brand" href="https://ophek.co.il/">אופק עוז-אל</a>
+<nav class="nav" aria-label="חלקי העמוד">
+<a href="#pilot">הפיילוט</a>
+<a href="#facts">מידע מעשי</a>
+<a href="#me">מי אני</a>
+<a href="#contact">צור קשר</a>
+</nav>
+</div>
+</header>
+
+<main>
+<section class="hero">
+<picture>
+<source media="(max-width:900px)" srcset="hero-phone.jpg">
+<img src="hero.jpg" width="1600" height="851" alt="מתוך המשחק: דמות בגלימה כחולה ובכובע רחב שוליים עומדת ביער סתווי מול יצור סגול ענק, חצי עכביש וחצי עטלף">
+</picture>
+<div class="wrap">
+<div class="text">
+<h1><bdi lang="en">The Unproven</bdi></h1>
+<p class="lead">משחק הרפתקאות תלת־ממדי שבו מתקדמים באמצעות הוכחות מתמטיות</p>
+<p class="sub">התלמידים יוצאים למסע, פוגשים יצורים ומתגברים עליהם בהוכחת משפטים, צעד אחר צעד. במשחק 28 שלבים בחמש ארצות, וכל שלב מלמד טכניקת הוכחה אחת. הוא מיועד לתלמידי חטיבה ותיכון מצטיינים, שמוכנים להוכיח ולא רק לחשב.</p>
+<div class="ctas">
+<a class="btn solid" href="https://unproven.ophek.co.il">שחקו במשחק</a>
+<a class="btn" href="#pilot">לפיילוט החינמי</a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band skyband" id="pilot">
+<div class="wrap pilot">
+<div>
+<h2>פיילוט חינם, אצלכם</h2>
+<p class="time"><bdi dir="ltr">60–90</bdi><span>דקות, מפגש אחד</span></p>
+</div>
+<div class="offer">
+<p>המפגש מיועד לקבוצה של כיתות ז׳–ט׳. אני מגיע אליכם ומעביר אותו בעצמי, כמפגש אורח בתוך קורס שכבר מתקיים אצלכם.</p>
+<p><b>מה אני מבקש בתמורה:</b> משוב כן, ורשות לצטט את המורה.</p>
+<a class="btn" href="#contact">לתיאום פיילוט</a>
+</div>
+</div>
+</section>
+
+<section class="band" id="try">
+<div class="wrap try">
+<div>
+<h2>נסו הוכחה אחת</h2>
+<dl class="task">
+<dt>ידוע</dt><dd><bdi>P</bdi> גורר את <bdi>Q</bdi>, <span class="nb">ו-<bdi>Q</bdi></span> גורר את <bdi>R</bdi>.</dd>
+<dt>צריך להוכיח</dt><dd><bdi>P</bdi> גורר את <bdi>R</bdi>.</dd>
+</dl>
+<p class="from">הוכחה מתוך המשחק, בשפת <bdi>Lean 4</bdi>.</p>
+</div>
+<div class="ward" id="ward">
+<div class="guard" id="guard" role="img" aria-label="המגן של היצור: נותרו 4 מתוך 4"><i></i><i></i><i></i><i></i></div>
+<div class="code" id="code" lang="en"><div>hpq : P → Q</div><div>hqr : Q → R</div><div class="goal">⊢ P → R</div></div>
+<div class="tiles" id="tiles" lang="en"><button type="button">apply hpq</button><button type="button">exact hp</button><button type="button">apply hqr</button><button type="button">intro hp</button></div>
+<p class="say" id="say" role="status">בחרו צעד. כל צעד נכון מסיר חלק מהמגן של היצור.</p>
+<button class="btn again" id="again" type="button" hidden>שוב מההתחלה</button>
+</div>
+</div>
+<picture class="lands">
+<source media="(max-width:700px)" srcset="lands-narrow.svg" width="400" height="250">
+<img src="lands-wide.svg" width="1240" height="216" loading="lazy" alt="מפת חמש הארצות של המשחק, מצוירות כאיים לאורך דרך אחת">
+</picture>
+</section>
+
+<section class="band light" id="facts">
+<div class="wrap">
+<h2>מידע מעשי</h2>
+<dl class="facts">
+<div><dt>רץ בדפדפן במחשב</dt><dd>אין מה להתקין. מומלץ <bdi>Chrome</bdi> מעודכן.</dd></div>
+<div><dt>בלי הרשמה</dt><dd>נכנסים לקישור ומתחילים לשחק.</dd></div>
+<div><dt>בלי פרסומות ובלי מעקב</dt><dd>המשחק עצמו לא שולח מידע על התלמידים.</dd></div>
+<div><dt>ההתקדמות נשמרת רק במכשיר</dt><dd>היא נשמרת בדפדפן, ולכן לא עוברת למחשב אחר.</dd></div>
+<div><dt>שחקן אחד בכל פעם</dt><dd>אין צ׳אט ואין קשר עם שחקנים אחרים.</dd></div>
+<div><dt>המשחק באנגלית</dt><dd>את המפגש אני מנחה בעברית.</dd></div>
+</dl>
+</div>
+</section>
+
+<section class="band light me" id="me">
+<div class="wrap">
+<h2>מי אני</h2>
+<div class="tl">
+<div class="row"><span class="y">לימודים</span><div><b>למדתי בתוכנית הבין-תחומית לתלמידים מצטיינים ע״ש עדי לאוטמן, אוניברסיטת תל אביב</b><p>מסלול ישיר לתואר שני שמתקבלים אליו כ-15 סטודנטים בשנה, עם תוכנית לימודים אישית מכל רחבי האוניברסיטה.</p></div></div>
+<div class="row"><span class="y">צה״ל</span><div><b>מדריך טכנולוגי</b><p>העברתי קורסים טכנולוגיים וחנכתי מתגייסים מצטיינים בתוכנית צבאית אינטנסיבית.</p></div></div>
+<div class="row"><span class="y">בני נוער</span><div><b>מורה מתנדב, <bdi>Techlift</bdi></b><p>לימדתי תכנות וחשיבה טכנולוגית לבני נוער בפנימייה.</p></div></div>
+<div class="row"><span class="y">אקדמיה</span><div><b>מתרגל פייתון, שנקר</b><p>וגם מרצה, כותב תוכן ומדריך במרכז הקורסים של אוניברסיטת תל אביב.</p></div></div>
+<div class="row"><span class="y">פיתוח</span><div><b>כעשר שנים כמפתח תוכנה</b><p>פיתחתי בין השאר משחקים חינוכיים, והובלתי פיצ׳רים במשחקי <bdi>Unity</bdi> שמיליוני משתמשים שיחקו בהם מדי יום.</p></div></div>
+</div>
+</div>
+</section>
+
+<section class="band contact" id="contact">
+<div class="wrap">
+<h2>בואו נדבר</h2>
+<p class="sub">אפשר לקבוע שיחה קצרה, או הדגמה של המשחק לצוות שלכם. כתבו לי:</p>
+<div class="mail">
+<a class="addr" href="mailto:hello@ophek.co.il">hello@ophek.co.il</a>
+<button class="btn copy" id="copy" type="button">העתקה</button>
+</div>
+<p class="foot">© 2026 אופק עוז-אל · תל אביב · <a href="https://ophek.co.il/">לאתר הראשי</a></p>
+</div>
+</section>
+</main>
+
+<script>
+{
+// One proof from the game ("Ward of the Chain"): for each state, the step that works, what it leaves to prove, and what to say.
+const $=id=>document.getElementById(id);
+const given=['hpq : P → Q','hqr : Q → R'];
+const ltr=s=>`\u2066${s}\u2069`; // keeps a Latin letter in place inside Hebrew text
+const steps=[
+  {goal:'P → R',move:'intro hp'},
+  {goal:'R',move:'apply hqr',say:`הנחנו ש-${ltr('P')} נכון. עכשיו צריך להוכיח את ${ltr('R')}.`},
+  {goal:'Q',move:'apply hpq',say:`כדי להוכיח את ${ltr('R')} מספיק להוכיח את ${ltr('Q')}.`},
+  {goal:'P',move:'exact hp',say:`כדי להוכיח את ${ltr('Q')} מספיק להוכיח את ${ltr('P')}.`},
+  {say:`את ${ltr('P')} כבר הנחנו, אז ההוכחה שלמה והמגן נעלם.`}
+];
+const first=$('say').textContent,tiles=[...$('tiles').children];
+let at=0;
+const show=(text,bad)=>{
+  const s=steps[at],end=at===steps.length-1,left=steps.length-1-at;
+  [...$('guard').children].forEach((e,i)=>e.classList.toggle('off',i>=left));
+  $('guard').setAttribute('aria-label',`המגן של היצור: נותרו ${left} מתוך 4`);
+  $('code').replaceChildren(...[...given,...(at?['hp : P']:[]),end?'No goals':'⊢ '+s.goal].map((t,i,a)=>{
+    const d=document.createElement('div');d.textContent=t;if(i===a.length-1)d.className='goal';return d}));
+  $('say').textContent=text;$('say').classList.toggle('bad',!!bad);
+  tiles.forEach(b=>b.disabled=end);$('again').hidden=!end;
+};
+tiles.forEach(b=>b.addEventListener('click',()=>{
+  if(b.textContent===steps[at].move){at++;show(steps[at].say);if(at===steps.length-1)$('again').focus({preventScroll:true})}
+  else show('הצעד הזה לא מתאים עכשיו. נסו צעד אחר.',true);
+}));
+$('again').addEventListener('click',()=>{at=0;show(first);tiles[0].focus({preventScroll:true})});
+
+const copy=$('copy');
+copy.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText('hello@ophek.co.il');copy.textContent='הועתק'}
+  catch(e){copy.textContent='לא הועתק'}
+  setTimeout(()=>copy.textContent='העתקה',1800);
+});
+}
+</script>
+</body>
+</html>
