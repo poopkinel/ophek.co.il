@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How can teachers teach in the AI era? · Ophek Ozelle</title>
+<meta name="description" content="When AI can solve the exercise, a grade no longer shows that the student learned. A model for teaching with simulations of the real world instead.">
+<link rel="canonical" href="https://ophek.co.il/teaching-in-the-ai-era/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How can teachers teach in the AI era?">
+<meta property="og:description" content="When AI can solve the exercise, a grade no longer shows that the student learned. So what should teachers do?">
+<meta property="og:url" content="https://ophek.co.il/teaching-in-the-ai-era/">
+<meta property="og:image" content="https://ophek.co.il/teaching-in-the-ai-era/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--sea:#0a2540;--paper:#e6edf2;--card:#f4f8fa;--ink:#0a2540;--mut:#33495f;--line:#b9c8d4;--ask:#b0234f;--teacher:#1c6630;--student:#14559c}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 "Hanken Grotesk",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ol{margin:0}
+h1,h2,h3{line-height:1.15;font-weight:600;letter-spacing:-.01em;text-wrap:balance}
+p{text-wrap:pretty}
+.wrap{max-width:1100px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.top,.hero,.end{background:var(--sea);color:#fff}
+.top .wrap{display:flex;align-items:center;min-height:64px}
+.top a{color:#fff;text-decoration:none;font-weight:700;padding:10px 0}
+.hero .wrap{padding-top:clamp(40px,7vw,80px);padding-bottom:clamp(44px,7vw,80px)}
+.hero h1{font-size:clamp(40px,7.5vw,80px);font-weight:300;max-width:13ch}
+.hero p{margin-top:20px;color:#c9def0}
+main section{padding-top:clamp(48px,7vw,80px)}
+main section:last-child{padding-bottom:clamp(56px,8vw,96px)}
+h2{font-size:clamp(28px,4vw,42px);max-width:24ch}
+h3{font-size:22px}
+section>p{margin-top:16px;max-width:62ch}
+.ask{color:var(--ask)}
+.big{font-size:clamp(22px,2.8vw,28px);line-height:1.35;font-weight:600}
+.flow{list-style:none;padding:0;margin:28px 0 0;display:flex;align-items:stretch}
+.flow .n{flex:0 0 auto;display:flex;align-items:center;justify-content:center;text-align:center;padding:14px 18px;border:2px solid var(--ink);border-radius:12px;background:var(--card);font-weight:600;line-height:1.25}
+.flow .n.x{border-color:var(--ask);color:var(--ask)}
+.flow .a{flex:1 1 0;min-width:96px;display:flex;flex-direction:column;justify-content:center;text-align:center;font-size:15px;line-height:1.2;font-weight:600;padding:0 6px}
+.flow .a::after{content:"→";font-size:26px;line-height:1;font-weight:400}
+.t{color:var(--teacher)}.s{color:var(--student)}
+.flow+p,.cards+p{margin-top:28px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:20px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+.card p{margin-top:10px;color:var(--mut)}
+.gets{margin-top:16px;padding-left:1.3em;max-width:62ch}
+.gets li{margin-top:8px}
+.loop{display:block;width:100%;max-width:640px;height:auto;margin-top:28px}
+.note{font-size:16px;color:var(--mut)}
+.end .wrap{padding-top:clamp(48px,7vw,80px);padding-bottom:40px}
+.end h2{color:#ffa3bc}
+.end .say{font-size:clamp(28px,4.6vw,48px);line-height:1.2;font-weight:300;margin-top:20px;max-width:24ch}
+.foot{margin-top:56px;padding-top:20px;border-top:1px solid rgba(143,211,255,.25);font-size:15px;color:#b5cde0}
+.foot a{color:#8fd3ff}
+:focus-visible{outline:3px solid #14559c;outline-offset:3px}
+.top :focus-visible,.end :focus-visible{outline-color:#8fd3ff}
+@media(max-width:1060px){
+.flow{flex-direction:column;align-items:flex-start}
+.flow .n{width:200px}
+.flow .a{flex:none;flex-direction:row-reverse;align-items:center;gap:12px;padding:8px 0 8px 88px;text-align:left}
+.flow .a::after{content:"↓"}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><a href="/">Ophek Ozelle</a></div></header>
+<div class="hero"><div class="wrap">
+<h1>How can teachers teach in the AI era?</h1>
+<p>Ophek Ozelle</p>
+</div></div>
+
+<main class="wrap">
+<section>
+<h2>First, let’s look at what we have today</h2>
+<p>The classical model:</p>
+<ol class="flow">
+<li class="n">Problem</li><li class="a t">Teacher</li><li class="n">Exercise</li><li class="a s">Student</li><li class="n">Solution</li><li class="a t">Teacher</li><li class="n">Grade / Score</li>
+</ol>
+</section>
+
+<section>
+<h2 class="ask">What happens when problems can be solved by AI?</h2>
+<p>The classical model in the AI era:</p>
+<ol class="flow">
+<li class="n">Problem</li><li class="a t">Teacher</li><li class="n">Exercise</li><li class="a s">Student or AI</li><li class="n">Solution</li><li class="a t">Teacher</li><li class="n">Grade / Score</li>
+</ol>
+<p class="big">Teachers can’t know for sure whether the student has learned.</p>
+<div class="cards">
+<div class="card"><h3>Option 1: Ask the student</h3><p>If the student has no other motivation but learning, they will probably tell you. If the student wants the grade or diploma, they might not.</p></div>
+<div class="card"><h3>Option 2: Test the student</h3><p>Give them a question that only someone who really solved the exercise would be able to answer. They can use AI again.</p></div>
+</div>
+<p>Either way, you still don’t know for sure whether the student learned.</p>
+</section>
+
+<section>
+<h2 class="ask">Is learning to use AI to solve problems part of what we want to teach?</h2>
+<p>I would say yes. This is a real skill used during real work.</p>
+</section>
+
+<section>
+<h2 class="ask">Is coming up with new questions for them to answer with AI relevant to their learning?</h2>
+<p>I would say no. It tests their ability to copy and paste text between two chats. It also doesn’t scale with my efforts as a teacher, and risks us entering a loop.</p>
+<p class="big">As long as the student keeps using AI to answer questions, there’s no real learning going on.</p>
+</section>
+
+<section>
+<h2>Option 3: Have the student face the real world</h2>
+<p>Translate the problem to a real-world use case, and let them attempt to solve it. You get:</p>
+<ol class="gets">
+<li>An abundance of relevant, high-fidelity problems for the student to work on.</li>
+<li>A real test of the student’s ability to use AI to solve real-world problems.</li>
+</ol>
+</section>
+
+<section>
+<h2 class="ask">How do I translate an exercise to a real-world problem?</h2>
+<p>Start by looking at what really happens in the classical model. How does a teacher come up with a problem?</p>
+<ol class="flow">
+<li class="n x">Experience</li><li class="a t">Teacher</li><li class="n">Problem</li><li class="a t">Teacher</li><li class="n">Exercise</li><li class="a s">Student</li><li class="n">Solution</li><li class="a t">Teacher</li><li class="n">Grade</li>
+</ol>
+<p>The teacher draws on their own experience, or on the experience they get from others. Use that experience.</p>
+<p>For example, if you want to teach a student about creating an AI assistant for doctors, have them build a real one and have it ready to be tested on an actual case.</p>
+</section>
+
+<section>
+<h2 class="ask">What if I don’t have access to an actual case? Or if the students are not yet ready for it?</h2>
+<p class="big">Simulate.</p>
+<p>The model I suggest is:</p>
+<ol class="flow">
+<li class="n x">Experience</li><li class="a t">Simulation, by teacher</li><li class="n">Problem</li><li class="a t">Simulation, by teacher</li><li class="n">Exercise*</li><li class="a s">Student with AI</li><li class="n">Solution</li><li class="a t">Teacher, preferably with simulation</li><li class="n">Grade</li>
+</ol>
+<p class="note">* If the simulation is good enough, exercises will be obvious from the problems.</p>
+</section>
+
+<section>
+<h2>This can also be represented as a loop</h2>
+<svg class="loop" viewBox="0 0 640 520" role="img" aria-label="Experience feeds a loop: simulation, problem, solution, score, and back to simulation">
+<g fill="none" stroke="#0a2540" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M320 60V98M310 88l10 12 10-12" stroke="#b0234f"/>
+<path d="M412 132Q530 132 530 236M519 226l11 12 11-12"/>
+<path d="M530 304Q530 460 412 460M423 449l-13 11 13 11"/>
+<path d="M228 460Q110 460 110 304M99 316l11-13 11 13"/>
+<path d="M110 236Q110 132 226 132M215 121l13 11-13 11"/>
+</g>
+<g fill="#f4f8fa" stroke="#0a2540" stroke-width="2">
+<rect x="235" y="4" width="170" height="54" rx="12" stroke="#b0234f"/><rect x="235" y="105" width="170" height="54" rx="12"/><rect x="450" y="243" width="160" height="54" rx="12"/><rect x="240" y="433" width="160" height="54" rx="12"/><rect x="30" y="243" width="160" height="54" rx="12"/>
+</g>
+<g fill="#0a2540" font-family="Hanken Grotesk,system-ui,sans-serif" font-size="24" font-weight="600" text-anchor="middle">
+<text x="320" y="39" fill="#b0234f">Experience</text><text x="320" y="140">Simulation</text><text x="530" y="278">Problem</text><text x="320" y="468">Solution</text><text x="110" y="278">Score</text>
+</g>
+</svg>
+<p class="big">This is what is sometimes called a <span class="ask">game loop</span>.</p>
+</section>
+</main>
+
+<footer class="end"><div class="wrap">
+<h2>What does that mean for the role of the teacher?</h2>
+<p class="say">The teacher verifies that the simulation corresponds to the real-world experience.</p>
+<p class="foot">© 2026 Ophek Ozelle · <a href="/">ophek.co.il</a> · <a href="https://www.linkedin.com/in/ophek-ozelle-3568ab149">LinkedIn</a></p>
+</div></footer>
+</body>
+</html>
